@@ -1,0 +1,40 @@
+name: Daily Autonomous Reel Upload
+
+on:
+  schedule:
+    # Viral IST slots: 09:00, 11:30, 13:00, 15:30, 17:30, 19:00, 20:30, 21:30, 22:30, 23:30 IST
+    - cron: '30 3 * * *'
+    - cron: '0 6 * * *'
+    - cron: '30 7 * * *'
+    - cron: '0 10 * * *'
+    - cron: '0 12 * * *'
+    - cron: '30 13 * * *'
+    - cron: '0 15 * * *'
+    - cron: '0 16 * * *'
+    - cron: '0 17 * * *'
+    - cron: '0 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  upload-next-reel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Upload next pending Reel via Zapier
+        env:
+          ZAPIER_WEBHOOK_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
+        run: python3 scripts/upload_next_reel.py
+
+      - name: Update REELS_MANIFEST.md
+        run: |
+          if ! git diff --quiet REELS_MANIFEST.md; then
+            git config user.name "hrlefx-autopilot[bot]"
+            git config user.email "actions@users.noreply.github.com"
+            git add REELS_MANIFEST.md
+            git commit -m "Mark next Reel as posted [skip ci]"
+            git push
+          fi
