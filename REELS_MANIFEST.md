@@ -11,7 +11,7 @@
 
 | # | Original | Renamed File | Day | Viral Time (IST) | Status | Raw URL |
 |---:|---|---|---:|---|---|---|
-| 1 | `h31.mp4` | `01_oppenheimer_increasing_density.mp4` | Day 1 | 09:00 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/01_oppenheimer_increasing_density.mp4` |
+| 1 | `h31.mp4` | `01_oppenheimer_increasing_density.mp4` | Day 1 | 09:00 | `posted (2026-12-04 02:42 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/01_oppenheimer_increasing_density.mp4` |
 | 2 | `h32.mp4` | `02_bateman_empathize_with_others.mp4` | Day 1 | 11:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/02_bateman_empathize_with_others.mp4` |
 | 3 | `h33.mp4` | `03_bateman_evelyn_you_just_dont.mp4` | Day 1 | 13:00 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/03_bateman_evelyn_you_just_dont.mp4` |
 | 4 | `h34.mp4` | `04_bateman_not_anymore.mp4` | Day 1 | 15:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/04_bateman_not_anymore.mp4` |
