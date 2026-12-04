@@ -17,7 +17,7 @@
 | 4 | `h34.mp4` | `04_bateman_not_anymore.mp4` | Day 1 | 15:30 | `posted (2026-12-04 17:30 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/04_bateman_not_anymore.mp4` |
 | 5 | `h35.mp4` | `05_bateman_rigorous_exercise_routine.mp4` | Day 1 | 17:30 | `posted (2026-12-04 19:00 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/05_bateman_rigorous_exercise_routine.mp4` |
 | 6 | `h36.mp4` | `06_bateman_murders_and_executions.mp4` | Day 1 | 19:00 | `posted (2026-12-04 19:19 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/06_bateman_murders_and_executions.mp4` |
-| 7 | `h38.mp4` | `07_bateman_dont_know_why.mp4` | Day 1 | 20:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/07_bateman_dont_know_why.mp4` |
+| 7 | `h38.mp4` | `07_bateman_dont_know_why.mp4` | Day 1 | 20:30 | `posted (2026-12-04 19:54 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/07_bateman_dont_know_why.mp4` |
 | 8 | `h39.mp4` | `08_bateman_my_punishment_continues.mp4` | Day 1 | 21:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/08_bateman_my_punishment_continues.mp4` |
 | 9 | `h310.mp4` | `09_bateman_morning_skin_routine.mp4` | Day 1 | 22:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/09_bateman_morning_skin_routine.mp4` |
 | 10 | `h311.mp4` | `10_bateman_wonderful_business_card.mp4` | Day 1 | 23:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/10_bateman_wonderful_business_card.mp4` |
