@@ -22,7 +22,7 @@
 | 9 | `h310.mp4` | `09_bateman_morning_skin_routine.mp4` | Day 1 | 22:30 | `posted (2026-12-04 21:30 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/09_bateman_morning_skin_routine.mp4` |
 | 10 | `h311.mp4` | `10_bateman_wonderful_business_card.mp4` | Day 1 | 23:30 | `posted (2026-12-04 21:40 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/10_bateman_wonderful_business_card.mp4` |
 | 11 | `h312.mp4` | `11_bateman_office_phone_call.mp4` | Day 2 | 09:00 | `posted (2026-12-05 00:02 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/11_bateman_office_phone_call.mp4` |
-| 12 | `h313.mp4` | `12_bateman_night_panic.mp4` | Day 2 | 11:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/12_bateman_night_panic.mp4` |
+| 12 | `h313.mp4` | `12_bateman_night_panic.mp4` | Day 2 | 11:30 | `posted (2026-12-05 02:05 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/12_bateman_night_panic.mp4` |
 | 13 | `h314.mp4` | `13_bateman_card_closeup.mp4` | Day 2 | 13:00 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/13_bateman_card_closeup.mp4` |
 | 14 | `h315.mp4` | `14_bateman_works_at_pnp.mp4` | Day 2 | 15:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/14_bateman_works_at_pnp.mp4` |
 | 15 | `h316.mp4` | `15_bateman_jean_see_you_then.mp4` | Day 2 | 17:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/15_bateman_jean_see_you_then.mp4` |
