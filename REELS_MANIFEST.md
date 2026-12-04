@@ -19,7 +19,7 @@
 | 6 | `h36.mp4` | `06_bateman_murders_and_executions.mp4` | Day 1 | 19:00 | `posted (2026-12-04 19:19 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/06_bateman_murders_and_executions.mp4` |
 | 7 | `h38.mp4` | `07_bateman_dont_know_why.mp4` | Day 1 | 20:30 | `posted (2026-12-04 19:54 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/07_bateman_dont_know_why.mp4` |
 | 8 | `h39.mp4` | `08_bateman_my_punishment_continues.mp4` | Day 1 | 21:30 | `posted (2026-12-04 20:30 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/08_bateman_my_punishment_continues.mp4` |
-| 9 | `h310.mp4` | `09_bateman_morning_skin_routine.mp4` | Day 1 | 22:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/09_bateman_morning_skin_routine.mp4` |
+| 9 | `h310.mp4` | `09_bateman_morning_skin_routine.mp4` | Day 1 | 22:30 | `posted (2026-12-04 21:30 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/09_bateman_morning_skin_routine.mp4` |
 | 10 | `h311.mp4` | `10_bateman_wonderful_business_card.mp4` | Day 1 | 23:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/10_bateman_wonderful_business_card.mp4` |
 | 11 | `h312.mp4` | `11_bateman_office_phone_call.mp4` | Day 2 | 09:00 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/11_bateman_office_phone_call.mp4` |
 | 12 | `h313.mp4` | `12_bateman_night_panic.mp4` | Day 2 | 11:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/12_bateman_night_panic.mp4` |
