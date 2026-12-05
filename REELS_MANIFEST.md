@@ -36,7 +36,7 @@
 | 23 | `trip4/h33.mp4` | `23_dune2_emperor_velocity.mp4` | Day 3 | 13:00 | `posted (2026-12-06 02:52 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/23_dune2_emperor_velocity.mp4` |
 | 24 | `trip4/h316.mp4` | `24_tokyo_drift_han_shibuya.mp4` | Day 3 | 15:30 | `posted (2026-12-06 03:39 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/24_tokyo_drift_han_shibuya.mp4` |
 | 25 | `trip4/h34.mp4` | `25_dune2_wrong_side.mp4` | Day 3 | 17:30 | `posted (2026-12-06 04:10 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/25_dune2_wrong_side.mp4` |
-| 26 | `trip4/h35.mp4` | `26_dune2_pointing_the_way.mp4` | Day 3 | 19:00 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/26_dune2_pointing_the_way.mp4` |
+| 26 | `trip4/h35.mp4` | `26_dune2_pointing_the_way.mp4` | Day 3 | 19:00 | `posted (2026-12-06 04:25 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/26_dune2_pointing_the_way.mp4` |
 | 27 | `trip4/h36.mp4` | `27_dune2_knife_duel.mp4` | Day 3 | 20:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/27_dune2_knife_duel.mp4` |
 | 28 | `trip4/h37.mp4` | `28_dune2_gurney_signet.mp4` | Day 3 | 21:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/28_dune2_gurney_signet.mp4` |
 | 29 | `trip4/h38.mp4` | `29_dune2_empire_rise.mp4` | Day 3 | 22:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/29_dune2_empire_rise.mp4` |
