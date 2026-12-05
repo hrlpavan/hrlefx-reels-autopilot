@@ -30,6 +30,20 @@
 | 17 | `h318.mp4` | `17_bateman_spencer_wants_to_meet.mp4` | Day 2 | 20:30 | `posted (2026-12-05 06:04 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/17_bateman_spencer_wants_to_meet.mp4` |
 | 18 | `h319.mp4` | `18_bateman_mirror_monologue.mp4` | Day 2 | 21:30 | `posted (2026-12-05 09:00 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/18_bateman_mirror_monologue.mp4` |
 | 19 | `h320.mp4` | `19_bateman_bar_scene.mp4` | Day 2 | 22:30 | `posted (2026-12-05 11:30 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/19_bateman_bar_scene.mp4` |
+| 20 | `trip4/h31.mp4` | `20_dune2_fremen_paradise.mp4` | Day 2 | 15:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/20_dune2_fremen_paradise.mp4` |
+| 21 | `trip4/h315.mp4` | `21_tokyo_drift_race_burst.mp4` | Day 3 | 09:00 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/21_tokyo_drift_race_burst.mp4` |
+| 22 | `trip4/h32.mp4` | `22_dune2_emperor_belief.mp4` | Day 3 | 11:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/22_dune2_emperor_belief.mp4` |
+| 23 | `trip4/h33.mp4` | `23_dune2_emperor_velocity.mp4` | Day 3 | 13:00 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/23_dune2_emperor_velocity.mp4` |
+| 24 | `trip4/h316.mp4` | `24_tokyo_drift_han_shibuya.mp4` | Day 3 | 15:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/24_tokyo_drift_han_shibuya.mp4` |
+| 25 | `trip4/h34.mp4` | `25_dune2_wrong_side.mp4` | Day 3 | 17:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/25_dune2_wrong_side.mp4` |
+| 26 | `trip4/h35.mp4` | `26_dune2_pointing_the_way.mp4` | Day 3 | 19:00 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/26_dune2_pointing_the_way.mp4` |
+| 27 | `trip4/h36.mp4` | `27_dune2_knife_duel.mp4` | Day 3 | 20:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/27_dune2_knife_duel.mp4` |
+| 28 | `trip4/h37.mp4` | `28_dune2_gurney_signet.mp4` | Day 3 | 21:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/28_dune2_gurney_signet.mp4` |
+| 29 | `trip4/h38.mp4` | `29_dune2_empire_rise.mp4` | Day 3 | 22:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/29_dune2_empire_rise.mp4` |
+| 30 | `trip4/h39.mp4` | `30_dune2_doubt_to_dominance.mp4` | Day 3 | 23:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/30_dune2_doubt_to_dominance.mp4` |
+| 31 | `trip4/h310.mp4` | `31_dune2_desert_march.mp4` | Day 4 | 09:00 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/31_dune2_desert_march.mp4` |
+| 32 | `trip4/h312.mp4` | `32_dune2_family_legacy.mp4` | Day 4 | 11:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/32_dune2_family_legacy.mp4` |
+| 33 | `trip4/h314.mp4` | `33_dune2_harkonnen_clash.mp4` | Day 4 | 13:00 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/33_dune2_harkonnen_clash.mp4` |
 
 ---
 
@@ -129,3 +143,73 @@
 > Last call at the bar. Still playing the part.
 >
 > #americanpsycho #patrickbateman #nightlife #cinemaedit #film #reels #hrlefx
+
+### 20_dune2_fremen_paradise.mp4
+> "Lead them to paradise." — The desert never forgets a prophecy.
+>
+> #dune2 #paulatreides #denisvilleneuve #cinemaedit #scifi #reels #hrlefx
+
+### 21_tokyo_drift_race_burst.mp4
+> Pure velocity. No brakes—only sideways through the lights.
+>
+> #tokyodrift #fastandfurious #drift #velocityedit #carreels #reels #hrlefx
+
+### 22_dune2_emperor_belief.mp4
+> Empires fall the moment they underestimate the desert.
+>
+> #dune2 #paulatreides #cinemaedit #timotheechalamet #film #reels #hrlefx
+
+### 23_dune2_emperor_velocity.mp4
+> Power isn't inherited—it's taken in the storm.
+>
+> #dune2 #cinemaedit #velocityedit #scifi #denisvilleneuve #reels #hrlefx
+
+### 24_tokyo_drift_han_shibuya.mp4
+> Han in Shibuya: calm under neon while the city blurs past.
+>
+> #tokyodrift #han #shibuya #jdm #velocityedit #carreels #reels #hrlefx
+
+### 25_dune2_wrong_side.mp4
+> "You're on the wrong side." — Whispered fate in the shadows.
+>
+> #dune2 #benegesserit #cinemaedit #scifi #filmcommunity #reels #hrlefx
+
+### 26_dune2_pointing_the_way.mp4
+> "I'm pointing the way!" — When the prophet stops hesitating.
+>
+> #dune2 #paulatreides #muaddib #cinemaedit #timotheechalamet #reels #hrlefx
+
+### 27_dune2_knife_duel.mp4
+> May thy knife chip and shatter.
+>
+> #dune2 #paulatreides #feydrautha #cinemaedit #action #reels #hrlefx
+
+### 28_dune2_gurney_signet.mp4
+> Loyalty forged in battle—the signet still carries weight.
+>
+> #dune2 #gurneyhalleck #joshbrolin #cinemaedit #scifi #reels #hrlefx
+
+### 29_dune2_empire_rise.mp4
+> Golden dust and absolute silence before the war begins.
+>
+> #dune2 #paulatreides #cinemaedit #aesthetic #film #reels #hrlefx
+
+### 30_dune2_doubt_to_dominance.mp4
+> From doubt to dominance. Arrakis belongs to the Fremen.
+>
+> #dune2 #paulatreides #dune #cinemaedit #velocityedit #reels #hrlefx
+
+### 31_dune2_desert_march.mp4
+> Walking into the storm alone until the desert answers.
+>
+> #dune2 #paulatreides #arrakis #cinemaedit #scifi #reels #hrlefx
+
+### 32_dune2_family_legacy.mp4
+> House Atreides doesn't bow. Every scar is a reminder.
+>
+> #dune2 #houseatreides #cinemaedit #timotheechalamet #film #reels #hrlefx
+
+### 33_dune2_harkonnen_clash.mp4
+> Brutal precision in black, white, and sand.
+>
+> #dune2 #feydrautha #cinemaedit #velocityedit #scifi #reels #hrlefx
