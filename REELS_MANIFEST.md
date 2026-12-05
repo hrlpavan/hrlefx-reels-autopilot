@@ -30,7 +30,7 @@
 | 17 | `h318.mp4` | `17_bateman_spencer_wants_to_meet.mp4` | Day 2 | 20:30 | `posted (2026-12-05 06:04 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/17_bateman_spencer_wants_to_meet.mp4` |
 | 18 | `h319.mp4` | `18_bateman_mirror_monologue.mp4` | Day 2 | 21:30 | `posted (2026-12-05 09:00 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/18_bateman_mirror_monologue.mp4` |
 | 19 | `h320.mp4` | `19_bateman_bar_scene.mp4` | Day 2 | 22:30 | `posted (2026-12-05 11:30 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/19_bateman_bar_scene.mp4` |
-| 20 | `trip4/h31.mp4` | `20_dune2_fremen_paradise.mp4` | Day 2 | 15:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/20_dune2_fremen_paradise.mp4` |
+| 20 | `trip4/h31.mp4` | `20_dune2_fremen_paradise.mp4` | Day 2 | 15:30 | `posted (2026-12-05 15:30 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/20_dune2_fremen_paradise.mp4` |
 | 21 | `trip4/h315.mp4` | `21_tokyo_drift_race_burst.mp4` | Day 3 | 09:00 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/21_tokyo_drift_race_burst.mp4` |
 | 22 | `trip4/h32.mp4` | `22_dune2_emperor_belief.mp4` | Day 3 | 11:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/22_dune2_emperor_belief.mp4` |
 | 23 | `trip4/h33.mp4` | `23_dune2_emperor_velocity.mp4` | Day 3 | 13:00 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/23_dune2_emperor_velocity.mp4` |
