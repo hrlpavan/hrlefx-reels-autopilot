@@ -29,7 +29,7 @@
 | 16 | `h317.mp4` | `16_bateman_jean_smile.mp4` | Day 2 | 19:00 | `posted (2026-12-05 05:10 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/16_bateman_jean_smile.mp4` |
 | 17 | `h318.mp4` | `17_bateman_spencer_wants_to_meet.mp4` | Day 2 | 20:30 | `posted (2026-12-05 06:04 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/17_bateman_spencer_wants_to_meet.mp4` |
 | 18 | `h319.mp4` | `18_bateman_mirror_monologue.mp4` | Day 2 | 21:30 | `posted (2026-12-05 09:00 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/18_bateman_mirror_monologue.mp4` |
-| 19 | `h320.mp4` | `19_bateman_bar_scene.mp4` | Day 2 | 22:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/19_bateman_bar_scene.mp4` |
+| 19 | `h320.mp4` | `19_bateman_bar_scene.mp4` | Day 2 | 22:30 | `posted (2026-12-05 11:30 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/19_bateman_bar_scene.mp4` |
 
 ---
 
