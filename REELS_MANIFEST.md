@@ -42,7 +42,7 @@
 | 29 | `trip4/h38.mp4` | `29_dune2_empire_rise.mp4` | Day 3 | 22:30 | `posted (2026-12-06 11:30 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/29_dune2_empire_rise.mp4` |
 | 30 | `trip4/h39.mp4` | `30_dune2_doubt_to_dominance.mp4` | Day 3 | 23:30 | `posted (2026-12-06 13:00 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/30_dune2_doubt_to_dominance.mp4` |
 | 31 | `trip4/h310.mp4` | `31_dune2_desert_march.mp4` | Day 4 | 09:00 | `posted (2026-12-07 01:41 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/31_dune2_desert_march.mp4` |
-| 32 | `trip4/h312.mp4` | `32_dune2_family_legacy.mp4` | Day 4 | 11:30 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/32_dune2_family_legacy.mp4` |
+| 32 | `trip4/h312.mp4` | `32_dune2_family_legacy.mp4` | Day 4 | 11:30 | `posted (2026-12-07 02:54 IST)` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/32_dune2_family_legacy.mp4` |
 | 33 | `trip4/h314.mp4` | `33_dune2_harkonnen_clash.mp4` | Day 4 | 13:00 | `pending` | `https://raw.githubusercontent.com/hrlpavan/hrlefx-reels-autopilot/main/trip4/33_dune2_harkonnen_clash.mp4` |
 
 ---
